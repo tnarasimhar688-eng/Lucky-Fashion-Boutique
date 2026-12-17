@@ -1,0 +1,322 @@
+\<!DOCTYPE html>
+
+\<html lang="en">
+\<head>
+&#x20;   \<meta charset="UTF-8">
+&#x20;   \<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<title>Lucky Fashion Boutique | Designer Blouse Studio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+```
+
+\</head>
+
+\<body>
+
+\<!-- NAVBAR -->
+
+\<header>     \<nav class="navbar">
+
+```
+    <div class="logo">
+        <span>✿</span> LUCKY
+        <small>FASHION BOUTIQUE</small>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="#booking" class="nav-btn">Book Now</a>
+
+    <div class="menu" onclick="toggleMenu()">☰</div>
+
+</nav>
+```
+
+\</header>
+
+\<!-- HOME -->
+
+\<section class="hero" id="home">
+
+```
+<div class="hero-content">
+
+    <p class="subtitle">ELEGANCE • TRADITION • DESIGN</p>
+
+    <h1>
+        Beauty Begins<br>
+        With The Perfect <span>Blouse</span>
+    </h1>
+
+    <p>
+        Discover beautifully crafted designer blouses,
+        premium computer embroidery and traditional Maggam work.
+    </p>
+
+    <div class="hero-buttons">
+
+        <a href="#gallery" class="primary-btn">Explore Designs</a>
+
+        <a href="#booking" class="secondary-btn">Book Your Design</a>
+
+    </div>
+
+</div>
+```
+
+\</section>
+
+\<!-- ABOUT -->
+
+\<section class="about section" id="about">
+
+```
+<div class="about-image">
+
+    <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=900"
+         alt="Traditional Indian Fashion">
+
+</div>
+
+<div class="about-content">
+
+    <p class="subtitle">WELCOME TO LUCKY BOUTIQUE</p>
+
+    <h2>Where Every Stitch <span>Tells a Story</span></h2>
+
+    <p>
+        We bring creativity and tradition together to create
+        beautiful blouse designs.
+
+        Every design is crafted with care, elegance and
+        attention to detail.
+    </p>
+
+    <a href="#services" class="primary-btn">Discover More</a>
+
+</div>
+```
+
+\</section>
+
+\<!-- SERVICES -->
+
+\<section class="services section" id="services">
+
+```
+<div class="section-heading">
+
+    <p class="subtitle">WHAT WE OFFER</p>
+
+    <h2>Our Special Services</h2>
+
+    <p>Beautiful designs made with love and creativity.</p>
+
+</div>
+
+<div class="service-container">
+
+    <div class="service-card">
+        <div class="service-icon">✿</div>
+        <h3>Computer Embroidery</h3>
+        <p>Beautiful and precise embroidery designs for every special occasion.</p>
+    </div>
+
+    <div class="service-card">
+        <div class="service-icon">❀</div>
+        <h3>Maggam Work</h3>
+        <p>Traditional handcrafted designs with elegant detailing and creativity.</p>
+    </div>
+
+    <div class="service-card">
+        <div class="service-icon">✂</div>
+        <h3>Blouse Stitching</h3>
+        <p>Custom blouse stitching with beautiful finishing and unique designs.</p>
+    </div>
+
+</div>
+```
+
+\</section>
+
+\<!-- COLLECTION -->
+
+\<section class="collection section" id="gallery">
+
+```
+<div class="section-heading">
+
+    <p class="subtitle">OUR COLLECTION</p>
+
+    <h2>Featured Designs</h2>
+
+    <p>Explore our beautiful designer collections.</p>
+
+</div>
+
+<div class="gallery-container">
+
+    <!-- TRADITIONAL -->
+
+    <div class="gallery-card">
+
+        <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=700"
+             alt="Traditional Collection">
+
+        <div class="gallery-info">
+            <h3>Traditional Collection</h3>
+            <p>Elegant Traditional Designs</p>
+        </div>
+
+    </div>
+
+
+    <!-- UPDATED DESIGNER COLLECTION IMAGE -->
+
+    <div class="gallery-card">
+
+        <img src="images/designer-collection.png"
+             alt="Lucky Boutique Designer Collection">
+
+        <div class="gallery-info">
+            <h3>Designer Collection</h3>
+            <p>Exclusive Designer Blouse Designs</p>
+        </div>
+
+    </div>
+
+
+    <!-- BRIDAL -->
+
+    <div class="gallery-card">
+
+        <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=700"
+             alt="Bridal Collection">
+
+        <div class="gallery-info">
+            <h3>Bridal Collection</h3>
+            <p>Special Occasion Designs</p>
+        </div>
+
+    </div>
+
+</div>
+```
+
+\</section>
+
+\<!-- BOOKING -->
+
+\<section class="booking section" id="booking">
+
+```
+<div class="booking-content">
+
+    <p class="subtitle">YOUR DESIGN, YOUR STYLE</p>
+
+    <h2>Let's Create Something Beautiful</h2>
+
+    <p>Choose your favourite design and book your boutique appointment.</p>
+
+    <form id="bookingForm">
+
+        <input type="text" id="name"
+               placeholder="Your Name" required>
+
+        <input type="tel" id="phone"
+               placeholder="Mobile Number"
+               pattern="[0-9]{10}" required>
+
+        <select id="service" required>
+
+            <option value="">Select Your Service</option>
+            <option>Computer Embroidery</option>
+            <option>Maggam Work</option>
+            <option>Blouse Stitching</option>
+            <option>Bridal Collection</option>
+
+        </select>
+
+        <input type="date" id="date" required>
+
+        <textarea id="message"
+                  placeholder="Describe Your Design"></textarea>
+
+        <button type="submit" class="primary-btn">
+            Book Through WhatsApp
+        </button>
+
+    </form>
+
+</div>
+```
+
+\</section>
+
+\<!-- CONTACT -->
+
+\<section class="contact section" id="contact">
+
+```
+<div class="section-heading">
+
+    <p class="subtitle">GET IN TOUCH</p>
+
+    <h2>Contact Lucky Boutique</h2>
+
+    <p>Have a design in mind? Contact us today.</p>
+
+</div>
+
+<div class="contact-container">
+
+    <div class="contact-card">
+        <h3>📍 Visit Us</h3>
+        <p>Your Shop Address Here</p>
+        <p>Andhra Pradesh, India</p>
+    </div>
+
+    <div class="contact-card">
+        <h3>📞 Call Us</h3>
+        <p>+91 9391839091</p>
+    </div>
+
+    <div class="contact-card">
+        <h3>🕒 Opening Hours</h3>
+        <p>Monday – Saturday</p>
+        <p>10:00 AM – 8:00 PM</p>
+    </div>
+
+</div>
+```
+
+\</section>
+
+\<!-- FOOTER -->
+
+\<footer>
+
+```
+<h2>✿ LUCKY FASHION BOUTIQUE</h2>
+
+<p>Where Every Stitch Tells a Story.</p>
+
+<p>© 2026 Lucky Fashion Boutique. All Rights Reserved.</p>
+```
+
+\</footer>
+
+\<script src="script.js">\</script>
+
+\</body>
+\</html>
