@@ -286,11 +286,15 @@ header {
     transform: scale(1.05);
 }
 
-/* SPECIAL DESIGNER IMAGE */
+/* DESIGNER COLLECTION */
 
 .gallery-card:nth-child(2) img {
-    object-fit: contain;
-    background: #321d19;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+    background: #fffaf6;
+}
 }
 
 .gallery-info {
